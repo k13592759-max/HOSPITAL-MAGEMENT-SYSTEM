@@ -1,0 +1,9 @@
+SmartCare development terms
+
+This notice applies to this development build. The software is provided for evaluation and workflow development, not for live clinical care or emergency use. It is not certified or validated as a medical device or health-record system.
+
+You must be authorized to create the hospital or clinic workspace and to provide the organization and administrator details entered during registration. Keep this development server restricted to a trusted network. Do not enter real patient information until the security, privacy, clinical, backup and deployment reviews are complete.
+
+No subscription or payment is created by registration. No email or SMS verification, password recovery, or external identity provider is configured in this development build. Development accounts are marked unverified and can sign in only while the application is running outside production mode.
+
+These development terms are an informational notice and are not a substitute for organization-specific legal terms.

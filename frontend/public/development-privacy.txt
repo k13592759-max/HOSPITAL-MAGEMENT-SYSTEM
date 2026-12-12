@@ -1,0 +1,7 @@
+SmartCare development privacy notice
+
+During registration, SmartCare stores the organization profile, administrator email/mobile, password hash, and the time the development notice was accepted in the configured application database. Passwords are hashed with Argon2. Registration details are not sent to an email or SMS provider because no such provider is configured.
+
+Clinic logo is accepted as a URL only in this version; the application does not upload or host the logo file. Third-party hosting may receive browser requests when that URL is later displayed.
+
+The application is not approved for real patient data. Configure access controls, TLS, encrypted backups, retention and incident handling, and obtain local privacy/security review before production use. For deletion or correction of registration information in this development build, contact the local system administrator.
