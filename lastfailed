@@ -1,0 +1,3 @@
+{
+  "tests/test_core_workflows.py::test_reports_are_date_scoped_aggregate_and_finance_fields_are_restricted": true
+}

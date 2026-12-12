@@ -1,0 +1,23 @@
+[
+  "tests/test_core_workflows.py::test_authentication_and_role_permissions",
+  "tests/test_core_workflows.py::test_concurrent_admission_has_exactly_one_winner",
+  "tests/test_core_workflows.py::test_concurrent_opd_registration_assigns_unique_tokens",
+  "tests/test_core_workflows.py::test_dashboard_uses_hospital_records_and_date_filter",
+  "tests/test_core_workflows.py::test_emergency_triage_is_staff_entered_and_linked_to_hospital",
+  "tests/test_core_workflows.py::test_insurance_claims_procurement_receipts_and_hr_attendance",
+  "tests/test_core_workflows.py::test_invoice_payment_balance_and_discharge_clearance",
+  "tests/test_core_workflows.py::test_ipd_allocation_prevents_double_booking_and_audits_transfer",
+  "tests/test_core_workflows.py::test_ipd_allocation_prevents_double_booking_and_preserves_transfer",
+  "tests/test_core_workflows.py::test_lab_requires_collection_and_separate_user_result_release",
+  "tests/test_core_workflows.py::test_nursing_observations_tasks_and_medication_require_confirmation",
+  "tests/test_core_workflows.py::test_opd_tokens_are_scoped_to_hospital_department_and_day",
+  "tests/test_core_workflows.py::test_patient_creation_duplicate_warning_and_tenant_boundary",
+  "tests/test_core_workflows.py::test_pharmacy_fefo_dispensing_is_atomic_and_auditable",
+  "tests/test_core_workflows.py::test_radiology_report_release_and_ot_overlap_protection",
+  "tests/test_core_workflows.py::test_reports_are_date_scoped_aggregate_and_finance_fields_are_restricted",
+  "tests/test_first_registration.py::test_clinic_registration_profile_hash_mobile_login_and_duplicate_handling",
+  "tests/test_first_registration.py::test_empty_installation_can_register_and_login_first_admin",
+  "tests/test_first_registration.py::test_initialized_installation_rejects_public_registration",
+  "tests/test_first_registration.py::test_registration_validation_and_initialized_installation_tenant_isolation",
+  "tests/test_first_registration.py::test_same_login_in_two_workspaces_requires_workspace_code"
+]
